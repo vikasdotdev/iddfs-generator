@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: iddfs-generator-vikas
+Version: 0.1
+Summary: Generates IDDFS Python code
+Author: Vikas Singh
+Dynamic: author
+Dynamic: summary
